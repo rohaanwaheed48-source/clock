@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Digital Clock & Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Digital Clock & Stopwatch</h1>
+
+
+    <div class="clock-box">
+      <h2>Digital Clock</h2>
+      <div id="clock">00:00:00</div>
+      <div id="date">Loading date...</div>
+    </div>
+
+   
+    <div class="stopwatch-box">
+      <h2>Stopwatch</h2>
+      <div id="stopwatch">00:00:00</div>
+
+      <div class="buttons">
+        <button onclick="startStopwatch()">Start</button>
+        <button onclick="stopStopwatch()">Stop</button>
+        <button onclick="resetStopwatch()">Reset</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
